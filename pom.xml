@@ -142,7 +142,16 @@
                 <configuration>
                     <source>17</source>
                     <doclint>none</doclint>
+                    <failOnError>false</failOnError>
                 </configuration>
+                <reportSets>
+                    <reportSet>
+                        <id>default</id>
+                        <reports>
+                            <report>javadoc</report>
+                        </reports>
+                    </reportSet>
+                </reportSets>
             </plugin>
 
             <plugin>
