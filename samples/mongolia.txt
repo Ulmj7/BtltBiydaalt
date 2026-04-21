@@ -1,0 +1,9 @@
+# Sample cards file for the Flashcard CLI.
+# Format:  question | answer
+# Lines starting with '#' are comments and are ignored.
+
+Capital of Mongolia | Ulaanbaatar
+Largest lake in Mongolia | Uvs
+Currency of Mongolia | Tugrik
+National animal of Mongolia | Horse
+Year Genghis Khan founded the Mongol Empire | 1206

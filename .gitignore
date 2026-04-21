@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.flattened-pom.xml
+dependency-reduced-pom.xml
+*.log
+.DS_Store
